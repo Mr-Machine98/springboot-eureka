@@ -1,0 +1,6 @@
+angularExpression=\#98FB98 | null | null | null | null | null
+angularExpressionBorder=\#D4AF37 | null | null | null | null | null
+directiveName=\#DA70D6 | null | true | null | null | null
+directiveParameterName=\#E6E6E6 | null | null | null | null | null
+eclipse.preferences.version=1
+overriddenByCSS=,angularExpression,directiveName,angularExpressionBorder,directiveParameterName,

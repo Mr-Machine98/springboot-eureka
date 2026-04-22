@@ -1,0 +1,10 @@
+eclipse.preferences.version=1
+overriddenByCSS=,syntaxColoring.numberLiteral.color,syntaxColoring.operator.color,syntaxColoring.comment.color,syntaxColoring.keyword.color,syntaxColoring.regExpLiteral.color,syntaxColoring.stringLiteral.color,syntaxColoring.identifier.color,syntaxColoring.punctuation.color,
+syntaxColoring.comment.color=124,124,124
+syntaxColoring.identifier.color=230,230,230
+syntaxColoring.keyword.color=218,112,214
+syntaxColoring.numberLiteral.color=255,99,71
+syntaxColoring.operator.color=230,230,230
+syntaxColoring.punctuation.color=230,230,230
+syntaxColoring.regExpLiteral.color=152,251,152
+syntaxColoring.stringLiteral.color=152,251,152

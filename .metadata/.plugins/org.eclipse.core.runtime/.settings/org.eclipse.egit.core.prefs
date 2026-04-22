@@ -1,0 +1,7 @@
+GitRepositoriesView.GitDirectories=E\:\\eclipse\\workspace\\msvc-users\\.git;E\:\\eclipse\\workspace\\msvc-items\\.git;E\:\\eclipse\\workspace\\msvc-products\\.git;E\:\\eclipse\\workspace\\config-server\\.git;E\:\\eclipse\\workspace\\libs-msvc-commons\\.git;E\:\\eclipse\\workspace\\msvc-gateway-server\\.git;E\:\\eclipse\\workspace\\eureka-server\\.git;
+GitRepositoriesView.GitDirectories.relative=msvc-users\\.git;msvc-items\\.git;msvc-products\\.git;config-server\\.git;libs-msvc-commons\\.git;msvc-gateway-server\\.git;eureka-server\\.git;
+core_autoIgnoreDerivedResources=false
+core_git_servers=
+core_preferredMergeStrategy=jgit-default-mergeStrategy
+core_ssh_default_agent=\\\\.\\pageant
+eclipse.preferences.version=1

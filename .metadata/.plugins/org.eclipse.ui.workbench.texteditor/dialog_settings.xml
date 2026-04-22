@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<item key="selection" value="Qua"/>
+		<list key="findhistory">
+			<item value="Qua"/>
+			<item value="micrometer-tracing"/>
+		</list>
+		<list key="replacehistory">
+		</list>
+	</section>
+	<section name="java.lang.Class">
+		<item key="selection" value="69e01343c8ca0cfc7846d3499ac2f9f8"/>
+		<item key="wrap" value="true"/>
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="incremental" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<list key="findhistory">
+			<item value="69e01343c8ca0cfc7846d3499ac2f9f8"/>
+			<item value="69e00be949035a77d7f4a631fddf64a6"/>
+			<item value="69e00dfbe946f0848e5e6c80f18328ad"/>
+			<item value="31b0bfca16a9b562b98431965afec9e0"/>
+			<item value="69d7162634bc3e90d045e727dc4c1f98"/>
+			<item value="69d714a9e10daf15d33ac3a8675f1c86"/>
+			<item value="69d714a9e10daf15d33ac3a8675f1c8669d714a9e10daf15d33ac3a8675f1c86"/>
+			<item value="69d6c2"/>
+			<item value="69d6c2baed374aec91ec25793fa656e7"/>
+			<item value="69d6c1"/>
+			<item value="69d6c1e1ab1e390b6a981ddd0edb090a"/>
+		</list>
+		<list key="replacehistory">
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="807"/>
+		<item key="DIALOG_Y_ORIGIN" value="288"/>
+		<item key="DIALOG_WIDTH" value="322"/>
+		<item key="DIALOG_HEIGHT" value="391"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+</section>

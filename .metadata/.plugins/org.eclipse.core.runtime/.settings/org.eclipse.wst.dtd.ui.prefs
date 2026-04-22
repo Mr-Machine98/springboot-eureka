@@ -1,0 +1,10 @@
+dtdComment=\#7C7C7C | null | null | true | null | null
+dtdData=\#E6E6E6 | null | null | null | null | null
+dtdDefault=\#E6E6E6 | null | null | null | null | null
+dtdKeyword=\#DA70D6 | null | true | null | null | null
+dtdString=\#98FB98 | null | null | null | null | null
+dtdSymbol=\#DDA0DD | null | null | null | null | null
+dtdTag=\#E6E6E6 | null | null | null | null | null
+dtdTagName=\#E6E6E6 | null | null | null | null | null
+eclipse.preferences.version=1
+overriddenByCSS=,dtdKeyword,dtdTag,dtdString,dtdTagName,dtdDefault,dtdData,dtdSymbol,dtdComment,

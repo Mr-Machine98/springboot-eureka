@@ -1,0 +1,12 @@
+eclipse.preferences.version=1
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.ClassID.color=135,206,235
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.Declaration.color=135,206,235
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.Element.color=240,230,140
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.comment.color=124,124,124
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.default.color=230,230,230
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.error.color=255,165,0
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.keyword.color=218,112,214
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.number.color=255,99,71
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.punctuation.color=212,175,55
+org.eclipse.e4.CSS.syntaxColorer.tokenStyles.string.color=152,251,152
+overriddenByCSS=,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.Element.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.number.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.Declaration.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.error.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.punctuation.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.keyword.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.comment.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.default.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.string.color,org.eclipse.e4.CSS.syntaxColorer.tokenStyles.ClassID.color,

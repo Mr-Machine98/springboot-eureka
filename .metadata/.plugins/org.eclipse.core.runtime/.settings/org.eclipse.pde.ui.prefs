@@ -1,0 +1,13 @@
+eclipse.preferences.version=1
+editor.color.default=230,230,230
+editor.color.externalized_string=152,251,152
+editor.color.header_assignment=230,230,230
+editor.color.header_attributes=230,230,230
+editor.color.header_key=218,112,214
+editor.color.header_osgi=218,112,214
+editor.color.header_value=152,251,152
+editor.color.instr=135,206,235
+editor.color.string=152,251,152
+editor.color.tag=230,230,230
+editor.color.xml_comment=124,124,124
+overriddenByCSS=,editor.color.header_assignment,editor.color.externalized_string,editor.color.instr,editor.color.string,editor.color.tag,editor.color.header_osgi,editor.color.default,editor.color.header_key,editor.color.header_attributes,editor.color.xml_comment,editor.color.header_value,

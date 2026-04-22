@@ -1,0 +1,17 @@
+cmd.TexColor=135,206,235
+com.TexColor=124,124,124
+com.TexStyle=2
+crl.TexColor=230,230,230
+def.BibColor=230,230,230
+def.TexColor=230,230,230
+eclipse.preferences.version=1
+equ.TexColor=152,251,152
+key.BibColor=218,112,214
+num.TexColor=255,99,71
+overriddenByCSS=,spe.TexColor,cmd.TexColor,equ.TexColor,com.TexColor,num.TexColor,str.BibColor,key.BibColor,typ.BibColor,sqr.TexColor,def.TexColor,verb.TexColor,def.BibColor,crl.TexColor,slc.BibColor,com.TexStyle,
+slc.BibColor=124,124,124
+spe.TexColor=255,165,0
+sqr.TexColor=245,222,179
+str.BibColor=152,251,152
+typ.BibColor=240,230,140
+verb.TexColor=221,160,221

@@ -1,0 +1,8 @@
+color_comment=124,124,124
+color_doc=124,124,124
+color_keyword=218,112,214
+color_normal=230,230,230
+color_number=255,99,71
+color_string=152,251,152
+eclipse.preferences.version=1
+overriddenByCSS=,color_normal,color_string,color_number,color_comment,color_doc,color_keyword,

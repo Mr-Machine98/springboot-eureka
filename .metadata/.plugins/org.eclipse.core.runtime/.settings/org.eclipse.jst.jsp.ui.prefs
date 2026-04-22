@@ -1,0 +1,10 @@
+SCRIPT_AREA_BORDER=\#D4AF37 | null | null | null | null | null
+commentBorder=\#7C7C7C | null | null | true | null | null
+commentText=\#7C7C7C | null | null | true | null | null
+eclipse.preferences.version=1
+jsp_content=\#E6E6E6 | null | null | null | null | null
+overriddenByCSS=,SCRIPT_AREA_BORDER,tagBorder,tagAttributeValue,tagAttributeEquals,jsp_content,commentBorder,tagAttributeName,commentText,
+tagAttributeEquals=\#E6E6E6 | null | null | null | null | null
+tagAttributeName=\#DA70D6 | null | true | null | null | null
+tagAttributeValue=\#98FB98 | null | null | null | null | null
+tagBorder=\#87CEEB | null | null | null | null | null
